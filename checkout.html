@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Details</title>
+    <style>
+        #details {
+            padding: 20px;
+            background-color: rgb(35, 82, 83);
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            font-size: large;
+            font-weight: bold;
+        }
+
+        p {
+            color: #ffffff;
+        }
+
+        h2 {
+            color: #ffffff;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            color: #333;
+        }
+
+        tbody tr {
+            color: #ddd;
+        }
+
+        tbody tr:hover {
+            background-color: #f1f1f1;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+<div id="details"></div>
+
+<script>
+    var div = document.getElementById("details");
+    var xhr = localStorage.getItem("paymentDetails");
+
+    if (xhr) {
+        var paymentDetails = JSON.parse(xhr);
+        
+        // Create table content
+        var tableHTML = `
+            <h2>Booking Successful!</h2>
+            <p>The client is awaiting arrival.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Customer Name</th>
+                        <th>Card Number</th>
+                        <th>Expiry Date</th>
+                        <th>CVV</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>${paymentDetails.name}</td>
+                        <td>${paymentDetails.number}</td>
+                        <td>${paymentDetails.expiry}</td>
+                        <td>${paymentDetails.cvv}</td>
+                    </tr>
+                </tbody>
+            </table>
+        `;
+        
+        // Add the table to the div
+        div.innerHTML = tableHTML;
+    } else {
+        div.innerHTML = "<p>No booking details available.</p>";
+    }
+</script>
+
+</body>
+</html>

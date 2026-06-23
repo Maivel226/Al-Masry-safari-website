@@ -1,0 +1,66 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Al Masry</title>
+  <link rel="stylesheet" href="signin.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+  
+    <div class="wrapper">
+        <form action="" id="signInForm">
+          <h1>Sign In</h1>
+          <div class="input-box">
+            <input type="text" placeholder="Username" required id="user">
+            <i class='bx bxs-user'></i>
+          </div>
+          <div class="input-box">
+            <input type="password" placeholder="Password" required id="passwordSignIn">
+            <i class='bx bxs-lock-alt'></i>
+          </div>
+          <div class="remember-forgot">
+            <label><input type="checkbox" class="termsCheckbox">Remember Me</label>
+            <a href="#">Forgot Password</a>
+          </div>
+          <button type="submit" class="btn">Sign In</button>
+          <div class="register-link">
+            <p>Don't have an account? <a href="#" onclick="toggleForms()">Sign Up</a></p>
+          </div>
+        </form>
+    
+        <form action="" id="signUpForm" class="hidden">
+          <h1>Sign Up</h1>
+          <div class="input-box">
+            <input type="text" placeholder="Username" required id="userSignUp">
+            <i class='bx bxs-user'></i>
+          </div>
+          <div class="input-box">
+            <input type="email" placeholder="Email" required id="emailSignUp">
+            <i class='bx bxs-envelope'></i>
+          </div>
+          <div class="input-box">
+            <input type="password" placeholder="Password" required id="passwordSignUp">
+            <i class='bx bxs-lock-alt'></i>
+          </div>
+          <div class="checkTerms">
+            <label><input type="checkbox" class="termsCheckbox"> I agree to the Terms & Conditions</label>
+          </div>
+          <br>
+          <button type="submit" class="btn">Sign Up</button>
+          <div class="register-link">
+            <p>Already have an account? <a href="#" onclick="toggleForms()">Sign In</a></p>
+          </div>
+        </form>
+    
+    </div>
+    
+    <script src="signin.js"></script>
+</body>
+</html>
+
+
+

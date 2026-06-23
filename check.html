@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="check.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <title>Check In</title>
+</head>
+
+<body>
+    <div class="content" id="home">
+        <nav>
+            <h2 class="logo">Al <span> MASRY </span></h2>  
+            <ul class="navbar">
+                <li>
+                    <a href="#">Home</a>
+                    <a href="combinedtrips.html">Book</a>
+                    <a href="ourteam.html">Our Team</a>
+                    <a href="#contact">Contact Us</a>
+                    <a href="signin.html" onclick="signOut()">Sing out</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="section1">
+            <div class="overlay">
+                <div class="chek-back">
+                    <h1 class="s1-titel1">Welcome To Al MASRY</h1>
+                    <p class="s1-p">Welcome to your adventure-filled <br> journey! Get ready to check in every day of your trip.</p>
+                    <button class="btn1s1"><a href="#section2-btn">Get Started !</a></button>
+                    <button class="btn2s1"><a href="#section4-btn">Learn more</a></button>
+
+                </div><!-- chek-back -->
+            </div><!-- overlay -->
+        </div><!-- section1 -->
+        <!-- !end sec1 -->
+        <div class="section2" id="section2-btn">
+            <div class="container">
+                <h1 class="ready">Get Ready for Your Adventure!</h1>
+                <div class="menu-container" id="menu-container">
+                    <!-- daynamic-->
+                </div>
+            </div>
+        </div>
+
+        <!-- !end sec2 -->
+        <div class="section3"></div>
+        <div class="contain">
+        </div><!-- container -->
+    </div><!--section3  -->
+    <!-- !  end sec3 -->
+    <div class="section4" id="section4-btn">
+        <div class="container">
+            <h1 class="ready">Exclusive Premier Offers: Unforgettable Adventures Await!</h1>
+            <div class="menu-container">
+                <div class="menu-item card_box">
+                    <span class="card"></span>
+                    <img src="./image/mousqo.jpg" alt="Mosque">
+                    <h2>Mosque Visit</h2>
+                    <p>Visit a historic mosque known for its stunning architecture.</p>
+                    <span id="price-fetch" class="price">Price: 200 EGP | Rating:
+                        <span class="rating">
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star">★</span>
+                        </span><br> <br>
+                        <button onclick="addCart()" class="add-btn">Add</button>
+                    </span>
+                </div>
+                <div class="menu-item card_box">
+                    <span class="card"></span>
+                    <img src="./image/diving.jpg" alt="Diving">
+                    <h2>Diving</h2>
+                    <p>Discover beautiful coral reefs and marine life while diving.</p>
+                    <span class="price">Price: 350 EGP | Rating:
+                        <span class="rating">
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                        </span><br> <br>
+                        <button onclick="addCart()" class="add-btn">Add</button>
+                    </span>
+                </div>
+                <div class="menu-item card_box">
+                    <span class="card"></span>
+                    <img src="./image/beach buggy.jpg" alt="Beach Buggy Ride">
+                    <h2>Beach Buggy Ride</h2>
+                    <p>Enjoy an adventurous ride along the beach with a buggy.</p>
+                    <span class="price">Price: 250 EGP | Rating:
+                        <span class="rating">
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star">★</span>
+                        </span><br> <br>
+                        <button onclick="addCart()" class="add-btn">Add</button>
+                    </span>
+                </div>
+                <div class="menu-item card_box">
+                    <span class="card"></span>
+                    <img src="./image/Windsurfing .jpg" alt="Windsurfing and Kitesurfing">
+                    <h2>Windsurfing and Kitesurfing</h2>
+                    <p>Experience the thrill of windsurfing and kitesurfing.</p>
+                    <span class="price">Price: 400 EGP | Rating:
+                        <span class="rating">
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                        </span><br> 
+                        <button onclick="addCart()" class="add-btn">Add</button>
+                    </span>
+                </div>
+                <div class="menu-item premier_box">
+                    <span class="premier-card"></span>
+                    <img src="./image/beautiful-tropical-beach-sea-ocean-with-coconut-palm-tree-umbrella-chair-blue-sky.jpg"
+                        alt="Tourist Islands Visit">
+                    <h2>Tourist Islands Visit</h2>
+                    <p>Visit beautiful tourist islands with stunning views.</p>
+                    <span class="price">Price: 300 EGP | Rating:
+                        <span class="rating">
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star">★</span>
+                        </span><br> <br>
+                        <button onclick="addCart()" class="add-btn">Add</button>
+                    </span>
+                </div>
+                <div class="menu-item premier_box">
+                    <span class="premier-card"></span>
+                    <img src="./image/catr.jpeg" alt="Cathedral Visit">
+                    <h2>Cathedral Visit</h2>
+                    <p>Discover the stunning architecture of a historic cathedral.</p>
+                    <span class="price">Price: 220 EGP | Rating:
+                        <span class="rating">
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star">★</span>
+                        </span><br> <br>
+                        <button onclick="addCart()" class="add-btn">Add</button>
+                    </span>
+                </div>
+                <div class="menu-item premier_box">
+                    <span class="premier-card"></span>
+                    <img src="./image/excited-audience-watching-confetti-fireworks-having-fun-music-festival-night-copy-space.jpg"
+                        alt="Party">
+                    <h2>Party</h2>
+                    <p>Join a lively party with music and entertainment.</p>
+                    <span class="price">Price: 450 EGP | Rating:
+                        <span class="rating">
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                        </span><br> <br> <br>
+                        <button onclick="addCart()" class="add-btn">Add</button>
+                    </span>
+                </div>
+                <div class="menu-item premier_box">
+                    <span class="premier-card"></span>
+                    <img src="./image/full-shot-happy-senior-friends-night.jpg" alt="Bedouin Gathering">
+                    <h2>Bedouin Gathering</h2>
+                    <p>Experience traditional Bedouin culture and hospitality.</p>
+                    <span class="price">Price: 300 EGP | Rating:
+                        <span class="rating">
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star rated">★</span>
+                            <span class="star">★</span>
+                        </span><br> <br> <br>
+                        <button onclick="addCart()" class="add-btn">Add</button>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--! end section4 -->
+    <div class="section3"></div>
+    <div class="contain">
+    </div><!-- container -->
+    </div><!--section3  -->
+    <!--! end section3 tow -->
+    <div class="section5">
+        <div class="payment-container">
+            <div class="payment-methods">
+                <h2>Choose your payment method</h2>
+                <div class="method" onclick="selectMethod('visa')">
+                    <img src="image/card_15999961.png" alt="Visa Icon" class="icon">
+                    <input type="radio" name="payment" id="visa">
+                    <label for="visa">Visa **** **** **** 8908</label>
+                    <p>Expires 09/27</p>
+                </div>
+                <div class="method" onclick="selectMethod('mastercard')">
+                    <img src="image/card_11041055.png" alt="MasterCard Icon" class="icon">
+                    <input type="radio" name="payment" id="mastercard">
+                    <label for="mastercard">MasterCard **** **** **** 7777</label>
+                    <p>Expires 01/24</p>
+                </div>
+                <div class="method" onclick="selectMethod('paypal')">
+                    <img src="image/paypal_11041080.png" alt="PayPal Icon" class="icon">
+                    <input type="radio" name="payment" id="paypal">
+                    <label for="paypal">PayPal **** **** **** 6498</label>
+                    <p>Expires 12/23</p>
+                </div>
+
+                <!-- عرض السعر الإجمالي -->
+                <div class="total-payment">
+                    <h3>Total Payment: <span id="total-payment-amount">6000</span> EGP</h3>
+                </div>
+
+                <button class="submit-button">Submit</button>
+            </div>
+            <div class="payment-details">
+                <!-- Visa details form -->
+                <div id="visa-details" class="details">
+                    <div class="card-preview">
+                        <img src="image/visa.jpg" alt="Visa Card">
+                    </div>
+                    <h3>Enter Visa Details</h3>
+                    <form>
+                        <label for="visa-name">Name on Card</label>
+                        <input type="text" id="visa-name" placeholder="Your Name">
+                        <div id="visa-error-message" style="color: red; display: none; margin-top: 5px;">
+                            <span class="error-icon">⚠️</span>
+                            <span class="error-text"></span>
+                        </div>
+                        <label for="visa-number">Card Number</label>
+                        <input type="text" id="visa-number" placeholder="**** **** **** 8908">
+
+                        <label for="visa-expiry">Expiry Date</label>
+                        <input type="text" id="visa-expiry" placeholder="MM/YY">
+
+                        <label for="visa-cvv">CVV</label>
+                        <input type="text" id="visa-cvv" placeholder="***">
+
+                        <div class="form-actions">
+                            <button type="button" class="cancel-button">Cancel</button>
+                            <button type="submit" class="submit-button">Submit</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- MasterCard details form -->
+                <div id="mastercard-details" class="details">
+                    <div class="card-preview">
+                        <img src="image/new-mastercard-2017.png" alt="MasterCard">
+                    </div>
+                    <h3>Enter MasterCard Details</h3>
+                    <form>
+                        <label for="master-name">Name on Card</label>
+                        <input type="text" id="master-name" placeholder="Your Name">
+                        <div id="master-error-message" style="color: red; display: none; margin-top: 5px;">
+                            <span class="error-icon">⚠️</span>
+                            <span class="error-text"></span>
+                        </div>
+                        <label for="master-number">Card Number</label>
+                        <input type="text" id="master-number" placeholder="**** **** **** 7777">
+
+                        <label for="master-expiry">Expiry Date</label>
+                        <input type="text" id="master-expiry" placeholder="MM/YY">
+
+                        <label for="master-cvv">CVV</label>
+                        <input type="text" id="master-cvv" placeholder="***">
+
+                        <div class="form-actions">
+                            <button type="button" class="cancel-button">Cancel</button>
+                            <button type="submit" class="submit-button">Submit</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- PayPal details form -->
+                <div id="paypal-details" class="details">
+                    <div class="card-preview">
+                        <img src="image/paypal_11041080.png" alt="PayPal">
+                    </div>
+                    <h3>Enter PayPal Details</h3>
+                    <form>
+                        <label for="paypal-email">PayPal Email</label>
+                        <input type="email" id="paypal-email" placeholder="your-email@example.com">
+
+                        <div class="form-actions">
+                            <button type="button" class="cancel-button">Cancel</button>
+                            <button type="submit" class="submit-button">Submit</button>
+                        </div>
+                    </form>
+                </div><!--payment-details -->
+            </div><!-- payment-methods -->
+        </div><!-- payment-container -->
+    </div><!-- sec5 -->
+    <script src="check.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Meals",
+    "description": "Savor the local cuisine with expert chefs.",
+    "image": "./image/breakfast-afternoon-tea-set-floating-around-swimming-pool.jpg",
+    "visitingTime": "9:00 AM - 11:00AM",
+    "rating": 4
+  },
+  {
+    "name": "Beach Visit",
+    "description": "Enjoy a relaxing day at the beautiful beach.",
+    "image": "./image/scenic-view-sandy-beach-beach-with-sun-beds-umbrellas-open-against-sea-mountains-hotel-resort-tekirova-kemer-turkey.jpg",
+    "visitingTime": "1:00 PM - 3:00PM",
+    "rating": 4
+  },
+  {
+    "name": "Cultural Tours",
+    "description": "Explore the rich culture and history of the area.",
+    "image": "./image/WhatsApp Image 2024-10-05 at 02.54.45_d4a2b670.jpg",
+    "visitingTime": "5:00 PM - 8:00PM",
+    "rating": 5
+  },
+  {
+    "name": "Outdoor Adventur",
+    "description": "Experience thrilling outdoor activities.",
+    "image": "./image/friends-night-beach-with-torches.jpg",
+    "visitingTime": "10:00 AM - 1:00PM",
+    "rating": 3
+  }]

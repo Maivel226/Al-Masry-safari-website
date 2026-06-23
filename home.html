@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+<body>
+
+    <!-- Home Section -->
+<!-- Navigation Bar -->
+<nav>
+    <h2 class="logo">Al <span> MASRY </span></h2>  
+    <ul class="navbar">
+        <li>
+            <a href="#">Home</a>
+            <a href="combinedtrips.html">Book</a>
+            <a href="ourteam.html">Our Team</a>
+            <a href="#contact">Contact Us</a>
+            <a href="signin.html" onclick="signOut()">Sing out</a>
+        </li>
+    </ul>
+</nav>
+
+<!-- Banner Section -->
+<div class="banner">
+    <video src="./12404879_3840_2160_25fps.mp4" type="video" autoplay muted loop></video>
+    <div class="layer"></div>
+    <div class="content" id="home"> 
+        <div class="title">
+            <h1 class="logo">Al <span> MASRY </span></h1> 
+            <p>Discover the hidden gems of Egypt with El Masry Company</p>
+            <a href="#contact" class="button">Contact Us</a>
+            <a href="#tours" class="button">Available Tours</a>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- لماذا السفر معنا -->
+<section id="why-choose-us" class="why-choose-us">
+    <div class="title-why">  
+        <h2>  About us?</h2>
+        <p>More than 25+ years of experience</p>
+    </div>
+    <div class="why-content">
+        <div class="text-section">
+            <p>Welcome to El Masry Company, your trusted partner for unforgettable local trips across the stunning landscapes of Egypt. We are passionate about showcasing the rich history, vibrant culture, and breathtaking natural beauty of our beloved country.<br>
+
+                With years of experience in the tourism industry, our dedicated team of local experts is committed to providing personalized travel experiences tailored to your preferences. From the pristine beaches of Dahab <br>
+                to the vibrant markets of Cairo and the serene deserts of Sharm El Sheikh, we offer a wide range of tours that cater to every traveler’s interests.
+                
+                At El Masry Company, we believe in sustainable tourism, <br>ensuring that our adventures not only enrich your experience but also preserve the beauty of our environment for future generations. Our goal is to create lasting memories for our clients while promoting the incredible heritage of Egypt.
+                
+                Join us on a journey of discovery, adventure, and cultural immersion. Experience Egypt like never before with El Masry Company!
+                
+                
+                magni voluptatem, provident numquam harum repellendus quia magnam dicta itaque sapiente?
+            </p>
+            <a href="#tours" class="btn-learn-more">Learn More</a>
+        </div>
+        <div class="image-section">
+            <img src="./images/pexels-eman-abdelrazik-80609558-8799566.jpg" alt="Image 1">
+            <img src="./images/pexels-zihang-feng-1144053548-20954997.jpg" alt="Image 2">
+            <img src="./images/pexels-matreding-4397889.jpg" alt="Image 3">
+            <img src="./images/pexels-the-world-hopper-929714-1851481.jpg" alt="Image 4">
+        </div>
+    </div>
+    <ul class="why-list">
+        <li>  Experienced guides   </li>
+        <li> Outstanding customer service</li>
+        <li> Unique trips</li>
+        <li> Best prices and offers</li>
+    </ul>
+</section>
+
+<hr>
+    <!-- Our Tours Section -->
+    <div class="section-margin" id="tours">
+        <div class="row">
+            <div class="col-6"><h2 class="title">Popular Tours</h2></div>
+        </div>
+    
+        <div class="row">
+            <div class="col-6">
+                <div class="tour-card">
+                    <img src="./images/pexels-ahmed-zaki-173186242-28322807.jpg" alt="Dahab" class="img-responsive">
+                    <div class="info">
+                        <p class="tour-title">Dahab tour</p>
+                        <p class="tour-date"><i class="fa fa-calendar"></i> 10 February 2023</p>
+                        <p class="description"><i class="fa fa-quote-left"></i> Known for its golden beaches, diving spots, and laid-back atmosphere <i class="fa fa-quote-right"></i></p>
+                    </div>
+                    <div class="details">
+                        <span class="duration">Duration: 7 days</span>
+                        <a href="#" class="price">8000</a>
+                    </div>
+                    <br>
+                    <a href="combinedtrips.html#DAHAB" class="book-now-btn">Learn more</a>
+                </div>
+            </div>
+            
+            <div class="col-6">
+                <div class="tour-card">
+                    <img src="./images/pexels-zihang-feng-1144053548-20954997.jpg" alt="North Coast tour image" class="img-responsive">
+                    <div class="info">
+                        <p class="tour-title">North Coast tour</p>
+                        <p class="tour-date"><i class="fa fa-calendar"></i> 15 May 2023</p>
+                        <p class="description"><i class="fa fa-quote-left"></i> The perfect mix of crystal-clear waters, soft sandy beaches, and vibrant nightlife <i class="fa fa-quote-right"></i></p>
+                    </div>
+                    <div class="details">
+                        <span class="duration">Duration: 5 days</span>
+                        <a href="#" class="price">9500</a>
+                    </div>
+                    <br>
+                    <a href="combinedtrips.html#NORTH" class="book-now-btn">Learn more</a>
+                </div>
+            </div>
+            
+            <div class="col-6">
+                <div class="tour-card">
+                    <img src="./images/pexels-svetozar-milashevich-99573-7974685.jpg" alt="Sharm El Sheikh tour image" class="img-responsive">
+                    <div class="info">
+                        <p class="tour-title">Sharm El Sheikh tour</p>
+                        <p class="tour-date"><i class="fa fa-calendar"></i> 25 June 2023</p>
+                        <p class="description"><i class="fa fa-quote-left"></i> A paradise for divers and sun-seekers, with luxury resorts and rich marine life <i class="fa fa-quote-right"></i></p>
+                    </div>
+                    <div class="details">
+                        <span class="duration">Duration: 6 days</span>
+                        <a href="#" class="price">10500</a>
+                    </div>
+                    <br>
+                    <a href="combinedtrips.html#SHARM" class="book-now-btn">Learn more</a>
+                </div>
+            </div>
+            
+            <div class="col-6">
+                <div class="tour-card">
+                    <img src="./images/pexels-refaatseoudyapd-4256440.jpg" alt="Hurghada tour image" class="img-responsive">
+                    <div class="info">
+                        <p class="tour-title">Hurghada tour</p>
+                        <p class="tour-date"><i class="fa fa-calendar"></i> 30 July 2023</p>
+                        <p class="description"><i class="fa fa-quote-left"></i> Enjoy sun-soaked beaches, vibrant coral reefs, and water sports adventures <i class="fa fa-quote-right"></i></p>
+                    </div>
+                    <div class="details">
+                        <span class="duration">Duration: 7 days</span>
+                        <a href="#" class="price">9800</a>
+                    </div>
+                    <br>
+                    <a href="combinedtrips.html#HURGHADA" class="book-now-btn">Learn more</a>
+                </div>
+            </div>
+            
+
+    <hr>
+<!-- gallery section -->
+<div class="gallery-section">
+    <h2 class="title-gallary">Gallery of our previous trip</h2> 
+    <br>
+
+    <div class="gallery">
+        <button class="prev">←</button>
+        <div class="gallery-wrapper">
+            <div class="gallery-images">
+                <div class="gallery-item active"> 
+                    <img src="./images/pexels-axp-photography-500641970-18934572.jpg" alt="Image 1">
+                    <p>This is from our trip to the mountains.</p> 
+                </div>
+                <div class="gallery-item">
+                    <img src="./images/pexels-alexazabache-3185480.jpg" alt="Image 2">
+                    <p>This is from our trip to the beach.</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="./images/pexels-fotoslian-2869649.jpg" alt="Image 3">
+                    <p>This is from our desert adventure.</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="./images/pexels-moaznegm-25323262.jpg" alt="Image 4">
+                    <p>This is another photo from our desert adventure.</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="./images/pexels-tarek-el-ansary-ansary-136597-8158121.jpg" alt="Image 5">
+                    <p>This is from our city tour.</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="./images/pexels-yousefsammm-11119460.jpg" alt="Image 6">
+                    <p>Sunset from our city tour.</p>
+                </div>
+            </div>
+        </div>
+        <button class="next">→</button>
+    </div>
+</div>
+
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="map">
+                    <img src="./images/pexels-davidmceachan-71241.jpg" alt="Map" class="map-image">
+                </div>
+                <div class="contact-form">
+                    <form action="#">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea rows="5" placeholder="Your Message" required></textarea>
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+<!-- footer -->
+
+<footer class="footer">
+    <div class="footer-content">
+        <div class="social-media">
+            <h3> Follow us on</h3>
+            <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <div class="contact-info">
+            <h3> Contact us</h3>
+            <p><i class="fas fa-phone"></i> +123 456 7890</p>
+            <p><i class="fas fa-envelope"></i> info@example.com</p>
+        </div>
+        <div class="branches">
+            <h3>Our branches</h3>
+            <p>Our branch 1: 123 Main St, City A</p>
+            <p>Our branch 2: 456 Elm St, City B</p>
+            <p>Our branch 3: 789 Oak St, City C</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2024 Al Masry Tourism Company. جميع الحقوق محفوظة.</p>
+    </div>
+</footer>
+
+<script>
+
+const galleryItems = document.querySelectorAll('.gallery-item');
+const prevButton = document.querySelector('.prev');
+const nextButton = document.querySelector('.next');
+
+let currentIndex = 0;
+function updateGallery() {
+    const translateX = currentIndex * -100;
+    const galleryImages = document.querySelector('.gallery-images');
+    galleryImages.style.transform = `translateX(${translateX}%)`;
+}
+
+
+prevButton.addEventListener('click', () => {
+    currentIndex = (currentIndex > 0) ? currentIndex - 1 : galleryItems.length - 1; 
+    updateGallery();
+});
+
+nextButton.addEventListener('click', () => {
+    currentIndex = (currentIndex < galleryItems.length - 1) ? currentIndex + 1 : 0; 
+    updateGallery();
+});
+
+updateGallery();
+
+// contact
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    var name = document.getElementById('name').value;
+    var email = document.getElementById('email').value;
+    var message = document.getElementById('message').value;
+
+    const namePattern = /^[A-Za-z\s]{3,}$/; 
+    if (!namePattern.test(name)) {
+        alert('The name must contain at least 3 characters and must consist of letters only.');
+        return; 
+    }
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/; 
+    if (!emailPattern.test(email)) {
+        alert('Please enter a valid email.');
+        return; 
+    }
+
+    localStorage.setItem('name', name);
+    localStorage.setItem('email', email);
+    localStorage.setItem('message', message);
+
+});
+
+window.onload = function() {
+    if (localStorage.getItem('name')) {
+        document.getElementById('name').value = localStorage.getItem('name');
+    }
+    if (localStorage.getItem('email')) {
+        document.getElementById('email').value = localStorage.getItem('email');
+    }
+    if (localStorage.getItem('message')) {
+        document.getElementById('message').value = localStorage.getItem('message');
+    }
+};
+
+    </script>
+</body>
+</html>
